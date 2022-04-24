@@ -1,6 +1,4 @@
 .idea
-.vscode
-**/.env
 api.json
 /Conf/*
 /venv
@@ -13,3 +11,5 @@ api.json
 /Trades/Potential/*
 sync_trades*.sh
 **/*.pyc
+config.bat
+node_modules

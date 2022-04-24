@@ -13,6 +13,8 @@ from Bot.ConfigLoader import ConfigLoader
 
 from Bot.Strategy.SmartOrder import SmartOrder
 
+import utils.transport
+import utils.session
 TRADE_FILE_PATH_PATTERN = '{}{}.json'
 
 TEST_PORTFOLIO_PATH = environ.get('TRADE_DIR', 'Trades/Test/')
